@@ -1,0 +1,6 @@
+.git
+.gitignore
+README.md
+Jenkinsfile
+deployment.yaml
+service.yaml
